@@ -1,0 +1,5 @@
+Collecting hydra-core
+  Downloading hydra_core-1.3.2-py3-none-any.whl.metadata (5.5 kB)
+Downloading hydra_core-1.3.2-py3-none-any.whl (154 kB)
+Installing collected packages: hydra-core
+Successfully installed hydra-core-1.3.2

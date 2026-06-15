@@ -1,0 +1,10 @@
+﻿L-env/
+coqui-env/
+.vs/
+.cursor/
+__pycache__/
+*.pyc
+tts_output/
+temp_tts/
+logs/
+Piper_Voices/

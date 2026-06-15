@@ -1,0 +1,5 @@
+Collecting pydantic
+  Downloading pydantic-2.12.3-py3-none-any.whl.metadata (87 kB)
+Downloading pydantic-2.12.3-py3-none-any.whl (462 kB)
+Installing collected packages: pydantic
+Successfully installed pydantic-2.12.3

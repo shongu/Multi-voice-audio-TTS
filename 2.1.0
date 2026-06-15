@@ -1,0 +1,5 @@
+Collecting omegaconf
+  Downloading omegaconf-2.3.0-py3-none-any.whl.metadata (3.9 kB)
+Downloading omegaconf-2.3.0-py3-none-any.whl (79 kB)
+Installing collected packages: omegaconf
+Successfully installed omegaconf-2.3.0
